@@ -1,1 +1,0 @@
-import"./usePageTitle-BSYFVFJJ.js";var e=RegExp(`(?<=^|[\\s(«„"—–])(${`а.в.во.и.к.ко.о.об.обо.с.со.у.не.ни.на.по.до.за.из.от.но.да.для.без.над.под.при.про`.split(`.`).join(`|`)}) +(?=\\S|$)`,`giu`),t=/ +([—–])/g,n=/(\d) +(?=[\p{L}%])/gu;function r(r){return r.replace(e,`$1\xA0`).replace(n,`$1\xA0`).replace(t,`\xA0$1`)}export{r as t};
