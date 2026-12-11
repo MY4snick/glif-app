@@ -1,0 +1,1 @@
+import{t as e}from"./id-CdeRJVzI.js";var t=[],n=new Set,r=()=>n.forEach(e=>e()),i={show(n){let a={...n,id:e(`toast`)};return t=[...t,a].slice(-4),r(),a.tone!==`error`&&setTimeout(()=>i.dismiss(a.id),6e3),a.id},dismiss(e){t=t.filter(t=>t.id!==e),r()},subscribe(e){return n.add(e),()=>{n.delete(e)}},list(){return t}};export{i as t};

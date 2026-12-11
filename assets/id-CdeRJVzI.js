@@ -1,0 +1,1 @@
+function e(e=`id`){let t=typeof crypto<`u`&&`randomUUID`in crypto?crypto.randomUUID().slice(0,8):Math.random().toString(36).slice(2,10);return`${e}_${Date.now().toString(36)}${t}`}export{e as t};
