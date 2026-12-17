@@ -1,1 +1,0 @@
-var e={base:`Базовый`,middle:`Средний`,advanced:`Продвинутый`};export{e as t};

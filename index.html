@@ -17,29 +17,35 @@
         var raw = localStorage.getItem('glif:state');
         var theme = raw ? JSON.parse(raw).settings.theme : 'system';
         if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme;
+        var locale = raw ? JSON.parse(raw).settings.locale : null;
+        if (locale) {
+          document.documentElement.lang = locale;
+          document.documentElement.dir = locale === 'he' ? 'rtl' : 'ltr';
+        }
       } catch (e) {}
     </script>
-    <script type="module" crossorigin src="./assets/index-Cy04bIRj.js"></script>
-    <link rel="modulepreload" crossorigin href="./assets/Icon-Bdhs2_F0.js">
-    <link rel="modulepreload" crossorigin href="./assets/Button-Cw5LA8qX.js">
+    <script type="module" crossorigin src="./assets/index-C_32pJkQ.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/i18n-CADCQ4We.js">
+    <link rel="modulepreload" crossorigin href="./assets/Button-C6MzpzzI.js">
     <link rel="modulepreload" crossorigin href="./assets/id-CdeRJVzI.js">
     <link rel="modulepreload" crossorigin href="./assets/toastStore-U9VS1Bq9.js">
-    <link rel="modulepreload" crossorigin href="./assets/usePageTitle-CIWO7YkN.js">
-    <link rel="modulepreload" crossorigin href="./assets/hooks-DQRMHCcZ.js">
-    <link rel="modulepreload" crossorigin href="./assets/Wordmark-BBkb4fVl.js">
-    <link rel="modulepreload" crossorigin href="./assets/typograph-ZrWUtONG.js">
-    <link rel="modulepreload" crossorigin href="./assets/ui.module-DMJu86aQ.js">
-    <link rel="modulepreload" crossorigin href="./assets/States-drscKyE0.js">
+    <link rel="modulepreload" crossorigin href="./assets/hooks-Dslu5pEN.js">
+    <link rel="modulepreload" crossorigin href="./assets/Wordmark-MkjeZwr9.js">
+    <link rel="modulepreload" crossorigin href="./assets/ui.module-i7LboBkA.js">
+    <link rel="modulepreload" crossorigin href="./assets/typograph-B2Q3zMz5.js">
+    <link rel="modulepreload" crossorigin href="./assets/States-DP_NpDRw.js">
+    <link rel="modulepreload" crossorigin href="./assets/rich-DxSBIP7R.js">
     <link rel="modulepreload" crossorigin href="./assets/search-WkDkhoH8.js">
-    <link rel="modulepreload" crossorigin href="./assets/useSearch-Cm8Bj0vG.js">
-    <link rel="modulepreload" crossorigin href="./assets/activity-BTbR1crm.js">
-    <link rel="modulepreload" crossorigin href="./assets/achievements-Y2E6mkLZ.js">
-    <link rel="modulepreload" crossorigin href="./assets/state-D9RnlgtQ.js">
-    <link rel="stylesheet" crossorigin href="./assets/Button-uLGRUzuF.css">
-    <link rel="stylesheet" crossorigin href="./assets/Wordmark-DA9EppE9.css">
-    <link rel="stylesheet" crossorigin href="./assets/ui-B6dY-ahU.css">
+    <link rel="modulepreload" crossorigin href="./assets/useSearch-A06rX6q2.js">
+    <link rel="modulepreload" crossorigin href="./assets/usePageTitle-DNleGcZ8.js">
+    <link rel="modulepreload" crossorigin href="./assets/activity-KgOO_hQS.js">
+    <link rel="modulepreload" crossorigin href="./assets/achievements-DCrsshV6.js">
+    <link rel="modulepreload" crossorigin href="./assets/state-Cnz8SATL.js">
+    <link rel="stylesheet" crossorigin href="./assets/Button-DMWlssNy.css">
+    <link rel="stylesheet" crossorigin href="./assets/Wordmark-LPg7PaAG.css">
+    <link rel="stylesheet" crossorigin href="./assets/ui-BxpOxUyz.css">
     <link rel="stylesheet" crossorigin href="./assets/useSearch-BURD99FL.css">
-    <link rel="stylesheet" crossorigin href="./assets/index-DIyFQQ0x.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-CuNZmfiC.css">
   </head>
   <body>
     <div id="root"></div>

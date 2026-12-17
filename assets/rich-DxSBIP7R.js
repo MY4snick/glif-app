@@ -1,0 +1,1 @@
+import{D as e,a as t,f as n,k as r,s as i}from"./i18n-CADCQ4We.js";var a=r(e(),1),o=n();function s(e,n){let r={},s={};for(let[e,t]of Object.entries(n))typeof t==`string`||typeof t==`number`?r[e]=t:s[e]=t;return i(e,r).split(/\{(\w+)\}/g).map((e,n)=>n%2==1?t()&&s[e]!==void 0?(0,o.jsx)(`bdi`,{children:s[e]},n):(0,o.jsx)(a.Fragment,{children:s[e]??`{${e}}`},n):e)}export{s as t};

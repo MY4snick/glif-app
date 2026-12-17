@@ -1,0 +1,1 @@
+import{s as e}from"./i18n-CADCQ4We.js";var t={base:`program.levelBase`,middle:`program.levelMiddle`,advanced:`program.levelAdvanced`},n={base:`program.levelBasePhrase`,middle:`program.levelMiddlePhrase`,advanced:`program.levelAdvancedPhrase`},r=n=>e(t[n]),i=t=>e(n[t]);function a(t){return[...e(`program.assignmentLetters`)][t]??String(t+1)}export{r as n,i as r,a as t};

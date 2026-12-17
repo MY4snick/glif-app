@@ -1,0 +1,1 @@
+import{D as e,k as t,s as n}from"./i18n-CADCQ4We.js";var r=t(e(),1);function i(e){(0,r.useEffect)(()=>{document.title=e?n(`app.pageTitle`,{title:e}):n(`app.pageTitleDefault`)},[e])}export{i as t};
